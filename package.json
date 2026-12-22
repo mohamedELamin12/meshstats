@@ -1,0 +1,29 @@
+{
+  "name": "meshstats",
+  "version": "1.0.0",
+  "description": "Analyze STL and OBJ meshes: volume, surface area, watertightness, and 3D-print estimates.",
+  "type": "module",
+  "bin": {
+    "meshstats": "bin/meshstats.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "stl",
+    "obj",
+    "3d-printing",
+    "mesh",
+    "cli"
+  ],
+  "license": "MIT"
+}
