@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="377" viewBox="0 0 860 377" role="img" aria-label="meshstats broken.stl examples/tetra.stl">
+  <defs>
+    <clipPath id="round"><rect x="0.5" y="0.5" width="859" height="376" rx="12" ry="12"/></clipPath>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#21262d"/><stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect x="0" y="0" width="860" height="377" fill="#0d1117"/>
+    <rect x="0" y="0" width="860" height="38" fill="url(#bar)"/>
+    <line x1="0" y1="38" x2="860" y2="38" stroke="#30363d" stroke-width="1"/>
+    <circle cx="20" cy="19" r="6" fill="#ff5f57"/>
+    <circle cx="40" cy="19" r="6" fill="#febc2e"/>
+    <circle cx="60" cy="19" r="6" fill="#28c840"/>
+    <text x="430" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">meshstats broken.stl examples/tetra.stl</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
+  <text x="24" y="71" xml:space="preserve"><tspan fill="#7ee787" font-weight="700">$ </tspan><tspan fill="#e6edf3" font-weight="700">meshstats broken.stl examples/tetra.stl; echo &quot;exit code: $?&quot;</tspan></text>
+  <text x="24" y="94" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">examples/tetra.stl</tspan></text>
+  <text x="24" y="117" xml:space="preserve"><tspan fill="#8b949e">  Format:</tspan><tspan fill="#8b949e">         </tspan><tspan fill="#e6edf3">stl-ascii</tspan></text>
+  <text x="24" y="140" xml:space="preserve"><tspan fill="#8b949e">  Triangles:</tspan><tspan fill="#8b949e">      </tspan><tspan fill="#e6edf3">4</tspan></text>
+  <text x="24" y="163" xml:space="preserve"><tspan fill="#8b949e">  Vertices:</tspan><tspan fill="#8b949e">       </tspan><tspan fill="#e6edf3">4</tspan></text>
+  <text x="24" y="186" xml:space="preserve"><tspan fill="#8b949e">  Edges:</tspan><tspan fill="#8b949e">          </tspan><tspan fill="#e6edf3">6</tspan></text>
+  <text x="24" y="209" xml:space="preserve"><tspan fill="#8b949e">  Bounding box:</tspan><tspan fill="#8b949e">   </tspan><tspan fill="#e6edf3">25 x 25 x 25 mm</tspan></text>
+  <text x="24" y="232" xml:space="preserve"><tspan fill="#8b949e">  Surface area:</tspan><tspan fill="#8b949e">   </tspan><tspan fill="#e6edf3">14.79 cm2</tspan></text>
+  <text x="24" y="255" xml:space="preserve"><tspan fill="#8b949e">  Volume:</tspan><tspan fill="#8b949e">         </tspan><tspan fill="#e6edf3">2.604 cm3</tspan></text>
+  <text x="24" y="278" xml:space="preserve"><tspan fill="#8b949e">  Watertight:</tspan><tspan fill="#8b949e">     </tspan><tspan fill="#3fb950" font-weight="700">yes</tspan></text>
+  <text x="24" y="301" xml:space="preserve"><tspan fill="#8b949e">  Print estimate:</tspan><tspan fill="#8b949e"> </tspan><tspan fill="#f2cc60">0.65 g at 20% infill (1.24 g/cm3; walls not included)</tspan></text>
+  <text x="24" y="324" xml:space="preserve"><tspan fill="#f85149">meshstats: broken.stl: No triangles found in ASCII STL</tspan></text>
+  <text x="24" y="347" xml:space="preserve"><tspan fill="#8b949e">exit code: 2</tspan></text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="376" rx="12" ry="12" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
